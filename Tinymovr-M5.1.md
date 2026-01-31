@@ -6,3 +6,6 @@
 1. tm_node Nummer notieren
 1. Häckchen in der GUI bei `dfu_mode` setzen
 1. cmd command `tinymovr_dfu --node_id=1 --bin="DOWNLOAD_PFAD\...upgrade.bin"` (node_id durch notierte tm_node Nummer ersetzen und DOWNLOAD_PFAD\...upgrade.bin mit tatsächlichem Dateipfad ersetzen)
+
+![CANine](https://github.com/ControlJo/Orion/blob/main/.github/Wiki/images/CANine.png)
+CANine
